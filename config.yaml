@@ -1,0 +1,5 @@
+database:
+  host: localhost
+  user: root
+  password: "hritikRM@1008"
+  database: ekyc_db

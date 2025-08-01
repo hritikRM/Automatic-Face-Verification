@@ -1,0 +1,11 @@
+streamlit
+mysql-connector-python
+PyYAML
+face_recognition
+opencv-python
+face_recognition
+
+easyocr
+mediapipe
+numpy
+opencv-python dlib imutils
