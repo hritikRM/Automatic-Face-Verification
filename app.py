@@ -5,7 +5,7 @@ import base64
 import tempfile
 from PIL import Image
 
-st.set_page_config(page_title="VeryFace")
+st.set_page_config(page_title="VeriFace")
 # Import backend modules
 from backend.ocr_engine import extr_text_from_img, extract_fields
 from backend.face_engine import verify_face
